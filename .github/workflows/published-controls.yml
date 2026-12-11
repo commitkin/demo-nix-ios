@@ -1,0 +1,13 @@
+name: Published iOS compile controls
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build pinned Rust toolchain
+        run: docker build --platform linux/amd64 -t nix-ios - < replay/Dockerfile
+      - name: Check the reported release and fixed downstream crate
+        run: docker run --rm -v "$PWD:/source:ro" nix-ios bash /source/replay/controls.sh

@@ -1,0 +1,9 @@
+[package]
+name = "nix-ios-compatibility"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[dependencies]
+nix = { version = "=0.31.3", default-features = false, features = ["socket"] }
