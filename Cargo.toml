@@ -6,4 +6,4 @@ publish = false
 license = "MIT"
 
 [dependencies]
-nix = { version = "=0.31.3", default-features = false, features = ["socket"] }
+nix = { version = "=0.31.3", default-features = false, features = ["socket", "ioctl"] }
