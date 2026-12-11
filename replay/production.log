@@ -1,0 +1,105 @@
+https://github.com/commitkin/demo-nix-ios/actions/runs/48853880843/job/150226318716
+Consumer 8b16574458665636d0b4ba126a5710bb2116fdb4
+Selected native runner records. Failure strings are JSON-decoded for readability.
+
+Parent
+COMMITKIN_PACKAGE {"artifact": "07ac3406782e8e74513030f02e59fba575324f417fe1494037b9b6e81648b032", "installed": "07ac3406782e8e74513030f02e59fba575324f417fe1494037b9b6e81648b032", "dependencies": "bfe5558ab54c884aa366a1f6c04a289131c86931f9e6f79caef307ad0b50584e", "selected_version": "0.2.189"}
+Passed tests: 1
+
+Candidate
+COMMITKIN_PACKAGE {"artifact": "03575fc8e323f80632ce2398bcebfaf60f7a32a884c0c7727332dd0b1d747a47", "installed": "03575fc8e323f80632ce2398bcebfaf60f7a32a884c0c7727332dd0b1d747a47", "dependencies": "bfe5558ab54c884aa366a1f6c04a289131c86931f9e6f79caef307ad0b50584e", "selected_version": "0.2.189"}
+Passed tests: 0
+ios::published_nix_socket_compiles_for_ios · thread 'published_nix_socket_compiles_for_ios' panicked at tests/ios.rs:12:5:
+cargo --config /tmp/commitkin-patch.toml check --locked --target aarch64-apple-ios -p nix --message-format=json
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1381:34
+AddressFamily::System, libc::sockaddr_ctl, sctl}
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1761:58
+pub struct SysControlAddr(pub(in super::super) libc::sockaddr_ctl);
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1769:46
+if l != mem::size_of::<libc::sockaddr_ctl>() as libc::socklen_t {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1780:22
+impl AsRef<libc::sockaddr_ctl> for SysControlAddr {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1781:36
+fn as_ref(&self) -> &libc::sockaddr_ctl {
+error[E0422]: cannot find struct, variant or union type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1790:30
+let addr = libc::sockaddr_ctl {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1791:46
+sc_len: mem::size_of::<libc::sockaddr_ctl>() as c_uchar,
+error[E0425]: cannot find value `AF_SYS_CONTROL` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1793:35
+ss_sysaddr: libc::AF_SYS_CONTROL as u16,
+error[E0425]: cannot find value `SYSPROTO_CONTROL` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/mod.rs:141:25
+KextControl = libc::SYSPROTO_CONTROL,
+nix 0.31.3 /opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/Cargo.toml cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d
+libc 0.2.189 /tmp/commitkin-crate/Cargo.toml local producer
+nix features ['ioctl', 'memoffset', 'socket']
+Cargo.lock sha256 43067333cd0e5be20d32a79c5e685bfdda7a4a725c981fe31274a42106e898aa
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Candidate retry
+COMMITKIN_PACKAGE {"artifact": "03575fc8e323f80632ce2398bcebfaf60f7a32a884c0c7727332dd0b1d747a47", "installed": "03575fc8e323f80632ce2398bcebfaf60f7a32a884c0c7727332dd0b1d747a47", "dependencies": "bfe5558ab54c884aa366a1f6c04a289131c86931f9e6f79caef307ad0b50584e", "selected_version": "0.2.189"}
+Passed tests: 0
+ios::published_nix_socket_compiles_for_ios · thread 'published_nix_socket_compiles_for_ios' panicked at tests/ios.rs:12:5:
+cargo --config /tmp/commitkin-patch.toml check --locked --target aarch64-apple-ios -p nix --message-format=json
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1381:34
+AddressFamily::System, libc::sockaddr_ctl, sctl}
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1761:58
+pub struct SysControlAddr(pub(in super::super) libc::sockaddr_ctl);
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1769:46
+if l != mem::size_of::<libc::sockaddr_ctl>() as libc::socklen_t {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1780:22
+impl AsRef<libc::sockaddr_ctl> for SysControlAddr {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1781:36
+fn as_ref(&self) -> &libc::sockaddr_ctl {
+error[E0422]: cannot find struct, variant or union type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1790:30
+let addr = libc::sockaddr_ctl {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1791:46
+sc_len: mem::size_of::<libc::sockaddr_ctl>() as c_uchar,
+error[E0425]: cannot find value `AF_SYS_CONTROL` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1793:35
+ss_sysaddr: libc::AF_SYS_CONTROL as u16,
+error[E0425]: cannot find value `SYSPROTO_CONTROL` in crate `libc`
+/opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/mod.rs:141:25
+KextControl = libc::SYSPROTO_CONTROL,
+nix 0.31.3 /opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/Cargo.toml cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d
+libc 0.2.189 /tmp/commitkin-crate/Cargo.toml local producer
+nix features ['ioctl', 'memoffset', 'socket']
+Cargo.lock sha256 43067333cd0e5be20d32a79c5e685bfdda7a4a725c981fe31274a42106e898aa
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Command verification
+https://github.com/commitkin/demo-nix-ios/actions/runs/48853648895/job/150225484361
+Verification attempt 1
+COMMITKIN_PACKAGE {"artifact": "07ac3406782e8e74513030f02e59fba575324f417fe1494037b9b6e81648b032", "installed": "07ac3406782e8e74513030f02e59fba575324f417fe1494037b9b6e81648b032", "dependencies": "bfe5558ab54c884aa366a1f6c04a289131c86931f9e6f79caef307ad0b50584e", "selected_version": "0.2.189"}
+Passed tests: 1

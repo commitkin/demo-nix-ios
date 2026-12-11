@@ -1,0 +1,39 @@
+{
+  "pr": "https://github.com/commitkin/demo-rust-libc/pull/1",
+  "head": "1341b99b030381e5fc9c92a39dc8bf2df38b96a6",
+  "base": "b4c10b39d42b70d5878dd05100d216180c288832",
+  "test_merge": "4f24740292cec3460f43ac3761f2c9fc81fa067d",
+  "app": {
+    "id": 2043789,
+    "slug": "commitkin",
+    "html_url": "https://github.com/apps/commitkin"
+  },
+  "check": {
+    "id": 150226294596,
+    "name": "Commitkin / downstream compatibility",
+    "status": "completed",
+    "conclusion": "failure",
+    "head_sha": "1341b99b030381e5fc9c92a39dc8bf2df38b96a6",
+    "html_url": "https://github.com/commitkin/demo-rust-libc/runs/150226294596",
+    "details_url": "https://app.commitkin.com/runs/01a2667c-3d9f-7024-a6d6-7c6a33e009cc",
+    "completed_at": "2026-12-11T19:03:27Z"
+  },
+  "summary": "A consumer passed on the base and produced a repeatable test or compiler failure on the proposed merge.",
+  "consumer_commit": "8b16574458665636d0b4ba126a5710bb2116fdb4",
+  "comparison_job": "https://github.com/commitkin/demo-nix-ios/actions/runs/48853880843/job/150226318716",
+  "verification_job": "https://github.com/commitkin/demo-nix-ios/actions/runs/48853648895/job/150225484361",
+  "published_control_job": "https://github.com/commitkin/demo-nix-ios/actions/runs/48853522678/job/150225058645",
+  "upstream_backport_parent": "c798a35af38c8c39cb0f2cf4c04b46a4af8ceaad",
+  "upstream_backport": "da60a42749e88b09d65cb87c0103c43f6296f13e",
+  "upstream_and_demo_patch_id": "01d27ba74a2fc9e98d7c482c9dccc83af178df2c",
+  "production_execution": {
+    "status": "regression",
+    "reason": "candidate_failed",
+    "runner_version": "1.0.2",
+    "workflow_run_id": 48853880843,
+    "verification": "pass"
+  },
+  "head_and_test_merge_tree": "49c269e6cb3af12e2b0bcbfb3ca35a39bfc6842c",
+  "base_and_upstream_parent_src_tree": "bf7ee5f39082ef18c35c7c6d42d940c592fd2a0d",
+  "head_and_upstream_backport_src_tree": "349d31809aa4989bc221d7a71ba226fbb26eea21"
+}

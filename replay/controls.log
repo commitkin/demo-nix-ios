@@ -1,0 +1,81 @@
+https://github.com/commitkin/demo-nix-ios/actions/runs/48853522678/job/150225058645
+Consumer 8b16574458665636d0b4ba126a5710bb2116fdb4
+
+Checking published nix 0.31.3 and published libc 0.2.191
+cargo check --locked --target aarch64-apple-ios -p nix --message-format=json
+   Compiling autocfg v1.5.1
+   Compiling cfg_aliases v0.2.2
+   Compiling libc v0.2.191
+    Checking bitflags v2.13.2
+   Compiling nix v0.31.3
+    Checking cfg-if v1.0.5
+   Compiling memoffset v0.9.1
+error: could not compile `nix` (lib) due to 9 previous errors
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1381:34
+AddressFamily::System, libc::sockaddr_ctl, sctl}
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1761:58
+pub struct SysControlAddr(pub(in super::super) libc::sockaddr_ctl);
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1769:46
+if l != mem::size_of::<libc::sockaddr_ctl>() as libc::socklen_t {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1780:22
+impl AsRef<libc::sockaddr_ctl> for SysControlAddr {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1781:36
+fn as_ref(&self) -> &libc::sockaddr_ctl {
+error[E0422]: cannot find struct, variant or union type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1790:30
+let addr = libc::sockaddr_ctl {
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1791:46
+sc_len: mem::size_of::<libc::sockaddr_ctl>() as c_uchar,
+error[E0425]: cannot find value `AF_SYS_CONTROL` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/addr.rs:1793:35
+ss_sysaddr: libc::AF_SYS_CONTROL as u16,
+error[E0425]: cannot find value `SYSPROTO_CONTROL` in crate `libc`
+/usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/src/sys/socket/mod.rs:141:25
+KextControl = libc::SYSPROTO_CONTROL,
+nix 0.31.3 /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.31.3/Cargo.toml cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d
+libc 0.2.191 /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.191/Cargo.toml 65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a
+nix features ['ioctl', 'memoffset', 'socket']
+Cargo.lock sha256 81f864ddf73b8d49e90163f2cf6d035e1147d0c1f6626bbd4f1065be367f2643
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+error[E0425]: cannot find type `sockaddr_ctl` in crate `libc`
+pub struct SysControlAddr(pub(in super::super) libc::sockaddr_ctl);
+ Downloading crates ...
+  Downloaded nix v0.32.0
+Checking published nix 0.32.0 and published libc 0.2.191
+cargo check --locked --target aarch64-apple-ios -p nix --message-format=json
+   Compiling autocfg v1.5.1
+   Compiling libc v0.2.191
+   Compiling cfg_aliases v0.2.2
+    Checking bitflags v2.13.2
+   Compiling nix v0.32.0
+    Checking cfg-if v1.0.5
+   Compiling memoffset v0.9.1
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.88s
+nix 0.32.0 /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nix-0.32.0/Cargo.toml 77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc
+libc 0.2.191 /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.191/Cargo.toml 65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a
+nix features ['ioctl', 'memoffset', 'socket']
+Cargo.lock sha256 52335dd546a8e5fa4c271a27fea37ce8c2eb4cb24dc7e85be9d8a4377dad190d
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
